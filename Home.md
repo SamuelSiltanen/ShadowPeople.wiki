@@ -8,4 +8,10 @@ The graphics part of the project implements a basic 3-D engine using modern grap
 
 The following features are currently planned:
 * Supported geometry: height field, basic primitives (box, sphere, cylinder, etc.), custom models (*.obj?)
-* 
+* Culling: Frustum and custom occlusion culling for height field, objects and clusters; back-face culling for clusters and triangles
+* Rendering modes: Solid, alpha-clipped, transparency in limited cases
+* Lighting: Physically-based reflection model (Diffuse + GGX), directional light (sun) and local lights, cascaded shadow maps + cube maps local lights, indirect lighting with light probes + SSAO
+* Animation: Limited support?
+* Modeled phenomena: Light-scattering fog, water, sky with clouds
+* Post-processing: Bloom, depth-of-field, tone mapping, temporal anti-aliasing
+* Debug and helpers: Line drawing, text drawing
