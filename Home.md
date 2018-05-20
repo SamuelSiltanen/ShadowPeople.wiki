@@ -1,6 +1,6 @@
 # Project ShadowPeople
 
-The purpose of this project is to build a minimal game engine for a 3-D adventure game. It is not a general purpose engine, but does only what it required for this specific task.
+The purpose of this project is to build a minimal game engine for a 3-D adventure game. It is not a general purpose engine, but does only what is required for this specific task.
 
 ## Graphics
 
